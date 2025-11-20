@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Event log output files
+system_events.json
+logs/
+*.json
+
+# virtual environment
+venv/
+.env/
+*.env
+
+# IDE configs
+.vscode/
+.idea/
